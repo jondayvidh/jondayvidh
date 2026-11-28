@@ -8,10 +8,6 @@
 
 I focus on building modern web applications and digital experiences that combine thoughtful interface design, purposeful engineering, and practical functionality. I'm particularly interested in creating solutions that are intuitive, maintainable, and scalable.
 
-[![GitHub](https://img.shields.io/badge/GitHub-0a0b0e?style=for-the-badge&logo=github&logoColor=93e6ef)](https://github.com/jondayvidh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0b0e?style=for-the-badge&logo=linkedin&logoColor=93e6ef)](https://www.linkedin.com/in/johndavidjabatubaldo/)
-[![X](https://img.shields.io/badge/X-0a0b0e?style=for-the-badge&logo=x&logoColor=93e6ef)](https://x.com/jondayvidh)
-
 <br>
 
 <img src="https://img.shields.io/badge/FOCUS-Frontend%20Development-1a8499?style=flat-square" />
