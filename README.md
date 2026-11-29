@@ -6,7 +6,7 @@
 
 Hi, I'm **JD**, a Computer Engineering undergraduate at the Polytechnic University of the Philippines, specializing in System Development.
 
-I like turning ideas into things people can actually use, and I'm just as curious about what happens *underneath* an interface as what's on top of it. Somewhere between "how does this work?" and "why does this feel nice?" is where I do my best thinking.
+I like turning ideas into things people can actually use, and I'm just as curious about what happens *underneath* an interface as what's on top of it. Somewhere between "how does this work?" and "why does this feel nice?" is where I do my best thinking. I'm particular about both.
 
 <br>
 
@@ -29,25 +29,28 @@ I like turning ideas into things people can actually use, and I'm just as curiou
 
 ### A little beyond the *code*
 
+I have high standards, and I'm not shy about them. They show up in more places than my code.
+
 <details>
-<summary><b>Cats, details, and other things I notice</b></summary>
+<summary><b>Standards, off the clock</b></summary>
 
 <br>
 
-I have a soft spot for cats and for small details that make something feel considered: an easing curve that lands just right, one extra pixel of breathing room, a cat asleep in a position that shouldn't be possible.
-
-Different subjects, same instinct. I like noticing what everyone else walks past.
+- **Sushi.** Good rice, good fish, and the restraint to leave it alone. I can tell when a kitchen respects the ingredient.
+- **Style.** Dressing well is a design discipline: fit, proportion, and the one detail that makes it look decided rather than accidental.
+- **Fragrance and grooming.** Presentation is part of the experience. The right scent, a clean finish, nothing left to chance.
+- **The through-line.** Taste is just attention to detail with better lighting. If my name is on it, it's finished.
 
 </details>
 
 <details>
-<summary><b>🐾 Psst. There's an easter egg in here</b></summary>
+<summary><b>Psst. There's an easter egg in here</b></summary>
 
 <br>
 
 ```java
-if (visitor.likesCats()) {
-    System.out.println("We're going to get along great.");
+if (visitor.hasTaste()) {
+    System.out.println("You can sit with us.");
 }
 ```
 
@@ -60,6 +63,6 @@ if (visitor.likesCats()) {
 <div align="center">
 
 *Thanks for stopping by. Make yourself at home.*
-*I'll keep the tests green, you bring the cats.*
+*I'll keep the tests green and the standards high.*
 
 </div>
