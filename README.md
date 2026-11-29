@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Hello, world. I'm JD. I build things, then make them better." width="100%">
+  <img src="profile-banner.svg" alt="Hello, world. I'm JD. I build things, then make them better." width="100%">
 </div>
 
 <br>
