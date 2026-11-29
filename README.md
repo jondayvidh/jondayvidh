@@ -94,23 +94,17 @@ I like a high bar and I'm not shy about it. It doesn't clock out when I close th
 
 > Different interests, same habit: I notice the details. If my name is on it, it's finished.
 
-<details>
-<summary><img src="https://img.shields.io/badge/PSST-93e6ef?style=for-the-badge" alt="Psst" title="Something is hidden here"> <b>Something's hidden here. Click only if you have taste.</b></summary>
+<div align="center">
 
 <br>
 
-<table>
-  <tr>
-    <td align="center">
-      <br>
-      <img src="https://img.shields.io/badge/ACCESS_GRANTED-1a8499?style=for-the-badge" alt="Access granted" title="Access granted"><br>
-      <h3 align="center"><i>You can sit with us.</i></h3>
-      <sub><code>visitor.hasTaste() == true</code></sub><br><br>
-    </td>
-  </tr>
-</table>
+<img src="https://img.shields.io/badge/MEMBERS_ONLY-095764?style=for-the-badge" alt="Members only" title="Members only">
 
-</details>
+<p align="center"><i>The back table is reserved.<br>Think you belong there?</i></p>
+
+<a href="#members-only"><img src="https://img.shields.io/badge/REQUEST_ACCESS-93e6ef?style=for-the-badge" alt="Request access to the back table" title="Request access"></a>
+
+</div>
 
 <div align="center">
 
@@ -123,3 +117,20 @@ I like a high bar and I'm not shy about it. It doesn't clock out when I close th
 *I'll keep the tests green and the standards high.*
 
 </div>
+
+<br>
+
+### Members *only*
+
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <br>
+      <img src="https://img.shields.io/badge/ACCESS_GRANTED-1a8499?style=for-the-badge" alt="Access granted" title="Access granted"><br>
+      <h3 align="center"><i>You can sit with us.</i></h3>
+      <code>visitor.hasTaste() == true</code><br>
+      <sub>Membership is non-transferable. Seating is at my discretion.</sub><br><br>
+      <a href="#a-little-beyond-the-code"><img src="https://img.shields.io/badge/BACK_TO_THE_PARTY-095764?style=for-the-badge" alt="Back to the party" title="Back to A little beyond the code"></a><br><br>
+    </td>
+  </tr>
+</table>
