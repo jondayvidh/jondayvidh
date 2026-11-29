@@ -25,26 +25,26 @@ I like turning ideas into things people can actually use, and I'm just as curiou
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/01-095764?style=for-the-badge" alt="01" title="Principle one"><br>
+      <br><img src="https://img.shields.io/badge/01-095764?style=for-the-badge" alt="01" title="Principle one"><br>
       <b>Start with a real problem.</b><br>
-      An idea is only as good as the person it helps.
+      An idea is only as good as the person it helps.<br><br>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/02-1a8499?style=for-the-badge" alt="02" title="Principle two"><br>
+      <br><img src="https://img.shields.io/badge/02-1a8499?style=for-the-badge" alt="02" title="Principle two"><br>
       <b>Function and feel, together.</b><br>
-      If it works but frustrates people, it isn't finished.
+      If it works but frustrates people, it isn't finished.<br><br>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/03-1a8499?style=for-the-badge" alt="03" title="Principle three"><br>
+      <br><img src="https://img.shields.io/badge/03-1a8499?style=for-the-badge" alt="03" title="Principle three"><br>
       <b>Clean over clever.</b><br>
-      Tidy design and maintainable code are a kindness to the next reader, usually future me.
+      Tidy design and maintainable code are a kindness to the next reader, usually future me.<br><br>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/04-095764?style=for-the-badge" alt="04" title="Principle four"><br>
+      <br><img src="https://img.shields.io/badge/04-095764?style=for-the-badge" alt="04" title="Principle four"><br>
       <b>Learn by building.</b><br>
-      Build it, test it, improve it, break it on purpose, repeat.
+      Build it, test it, improve it, break it on purpose, repeat.<br><br>
     </td>
   </tr>
 </table>
@@ -58,16 +58,16 @@ I have high standards, and I'm not shy about them. They show up in more places t
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="https://img.shields.io/badge/SUSHI-095764?style=for-the-badge" alt="Sushi" title="Sushi"><br>
-      Good rice, good fish, and the restraint to leave it alone. I can tell when a kitchen respects the ingredient.
+      <br><img src="https://img.shields.io/badge/SUSHI-095764?style=for-the-badge" alt="Sushi" title="Sushi"><br>
+      A good sushi night is one of my favorite things. I love the flavors, the freshness, and the whole little ritual of it.<br><br>
     </td>
     <td width="33%" valign="top">
-      <img src="https://img.shields.io/badge/STYLE-1a8499?style=for-the-badge" alt="Style" title="Style"><br>
-      Dressing well is a design discipline: fit, proportion, and the one detail that makes it look decided rather than accidental.
+      <br><img src="https://img.shields.io/badge/STYLE-1a8499?style=for-the-badge" alt="Style" title="Style"><br>
+      Putting an outfit together is genuinely fun for me. I love dressing up, playing with pieces, and walking out feeling put-together.<br><br>
     </td>
     <td width="33%" valign="top">
-      <img src="https://img.shields.io/badge/FRAGRANCE-095764?style=for-the-badge" alt="Fragrance and grooming" title="Fragrance and grooming"><br>
-      Presentation is part of the experience. The right scent, a clean finish, nothing left to chance.
+      <br><img src="https://img.shields.io/badge/FRAGRANCE-095764?style=for-the-badge" alt="Fragrance and grooming" title="Fragrance and grooming"><br>
+      I love smelling good and discovering new scents. The right fragrance is the finishing touch that makes the whole look feel complete.<br><br>
     </td>
   </tr>
 </table>
@@ -75,15 +75,20 @@ I have high standards, and I'm not shy about them. They show up in more places t
 > **The through-line.** Taste is just attention to detail with better lighting. If my name is on it, it's finished.
 
 <details>
-<summary><b>Psst. There's an easter egg in here</b></summary>
+<summary><img src="https://img.shields.io/badge/PSST-93e6ef?style=for-the-badge" alt="Psst" title="Something is hidden here"> <b>Something's hidden here. Click only if you have taste.</b></summary>
 
 <br>
 
-```java
-if (visitor.hasTaste()) {
-    System.out.println("You can sit with us.");
-}
-```
+<table>
+  <tr>
+    <td align="center">
+      <br>
+      <img src="https://img.shields.io/badge/ACCESS_GRANTED-1a8499?style=for-the-badge" alt="Access granted" title="Access granted"><br>
+      <h3 align="center"><i>You can sit with us.</i></h3>
+      <sub><code>visitor.hasTaste() == true</code></sub><br><br>
+    </td>
+  </tr>
+</table>
 
 </details>
 
