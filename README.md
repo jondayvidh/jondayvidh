@@ -1,67 +1,65 @@
- <div align="center">
-
-# JONDAYVIDH.
-
-### Engineered for the Future.
-
-**Computer Engineering Undergraduate · System Development**
-
-I focus on building modern web applications and digital experiences that combine thoughtful interface design, purposeful engineering, and practical functionality. I'm particularly interested in creating solutions that are intuitive, maintainable, and scalable.
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Hello, world. I'm JD. I build things, then make them better." width="100%">
+</div>
 
 <br>
 
-<img src="https://img.shields.io/badge/FOCUS-Frontend%20Development-1a8499?style=flat-square" />
-<img src="https://img.shields.io/badge/SPECIALIZATION-System%20Development-1a8499?style=flat-square" />
-<img src="https://img.shields.io/badge/OPEN%20TO-Internships%20%26%20Collaboration-1a8499?style=flat-square" />
+Hi, I'm **JD**, a Computer Engineering undergraduate at the Polytechnic University of the Philippines, specializing in System Development.
 
-</div>
+I like turning ideas into things people can actually use, and I'm just as curious about what happens *underneath* an interface as what's on top of it. Somewhere between "how does this work?" and "why does this feel nice?" is where I do my best thinking.
 
----
+<br>
 
-## About Me
+### How I like to *build*
 
-I'm a Computer Engineering undergraduate at the **Polytechnic University of the Philippines**, specializing in System Development.
+- **Start with a real problem.** An idea is only as good as the person it helps.
+- **Function and feel, together.** If it works but frustrates people, it isn't finished.
+- **Clean over clever.** Tidy design and maintainable code are a kindness to the next reader, usually future me.
+- **Learn by building.** Build it, test it, improve it, break it on purpose, repeat.
 
-My primary focus is front-end development, while continuously expanding my understanding of the broader application development stack. I enjoy bringing together interface design, application logic, and engineering principles to build digital experiences that are functional, intuitive, and maintainable.
+<br>
 
-I value clean code, thoughtful design, continuous learning, and purposeful problem-solving.
+### Currently *curious* about
 
-## Technical Stack
+- **Java**: how a language that values structure shapes the way I think about systems.
+- **APIs**: how separate pieces of software talk to each other, and what makes that conversation pleasant.
+- **AI-assisted development**: finding the practical middle, where it's a good collaborator and the judgment stays mine.
 
-### Languages & Web Technologies
+<br>
 
-![JavaScript](https://img.shields.io/badge/JavaScript%20ES6%2B-0a0b0e?style=flat-square&logo=javascript&logoColor=93e6ef)
-![Python](https://img.shields.io/badge/Python-0a0b0e?style=flat-square&logo=python&logoColor=93e6ef)
-![C++](https://img.shields.io/badge/C%2B%2B-0a0b0e?style=flat-square&logo=cplusplus&logoColor=93e6ef)
-![PHP](https://img.shields.io/badge/PHP-0a0b0e?style=flat-square&logo=php&logoColor=93e6ef)
-![HTML5](https://img.shields.io/badge/HTML5-0a0b0e?style=flat-square&logo=html5&logoColor=93e6ef)
-![CSS3](https://img.shields.io/badge/CSS3-0a0b0e?style=flat-square&logo=css3&logoColor=93e6ef)
+### A little beyond the *code*
 
-### Frameworks & Libraries
+<details>
+<summary><b>Cats, details, and other things I notice</b></summary>
 
-![React](https://img.shields.io/badge/React-0a0b0e?style=flat-square&logo=react&logoColor=93e6ef)
-![FastAPI](https://img.shields.io/badge/FastAPI-0a0b0e?style=flat-square&logo=fastapi&logoColor=93e6ef)
-![Three.js](https://img.shields.io/badge/Three.js-0a0b0e?style=flat-square&logo=threedotjs&logoColor=93e6ef)
-![Apache Cordova](https://img.shields.io/badge/Apache%20Cordova-0a0b0e?style=flat-square&logo=apachecordova&logoColor=93e6ef)
+<br>
 
-### Cloud & Database
+I have a soft spot for cats and for small details that make something feel considered: an easing curve that lands just right, one extra pixel of breathing room, a cat asleep in a position that shouldn't be possible.
 
-![AWS](https://img.shields.io/badge/AWS-0a0b0e?style=flat-square&logo=amazonaws&logoColor=93e6ef)
-![MySQL](https://img.shields.io/badge/MySQL-0a0b0e?style=flat-square&logo=mysql&logoColor=93e6ef)
+Different subjects, same instinct. I like noticing what everyone else walks past.
 
-### Development & Design Tools
+</details>
 
-![Git](https://img.shields.io/badge/Git-0a0b0e?style=flat-square&logo=git&logoColor=93e6ef)
-![GitHub](https://img.shields.io/badge/GitHub-0a0b0e?style=flat-square&logo=github&logoColor=93e6ef)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0a0b0e?style=flat-square&logo=visualstudiocode&logoColor=93e6ef)
-![Figma](https://img.shields.io/badge/Figma-0a0b0e?style=flat-square&logo=figma&logoColor=93e6ef)
+<details>
+<summary><b>🐾 Psst. There's an easter egg in here</b></summary>
+
+<br>
+
+```java
+if (visitor.likesCats()) {
+    System.out.println("We're going to get along great.");
+}
+```
+
+</details>
+
+<br>
 
 ---
 
 <div align="center">
 
-**Engineered with purpose. Built for what comes next.**
-
-<sub>© JONDAYVIDH.</sub>
+*Thanks for stopping by. Make yourself at home.*
+*I'll keep the tests green, you bring the cats.*
 
 </div>
