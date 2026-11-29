@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Hello, world. I'm JD.</title>
+  <desc id="d">A banner reading "hello, world. I'm JD. I build things, then make them better." beside a small hexagonal J and D mark over a faint constellation of dots.</desc>
+  <style>
+    .bg      { fill: #F3FBFE; stroke: #52B1E5; stroke-opacity: .35; }
+    .label   { fill: #667580; }
+    .title   { fill: #183246; }
+    .accent  { fill: #285A86; }
+    .sub     { fill: #667580; }
+    .rule    { fill: #52B1E5; }
+    .markJ   { stroke: #183246; }
+    .markD   { stroke: #52B1E5; }
+    .dot     { fill: #4385C0; }
+    .dotHi   { fill: #52B1E5; }
+    .link    { stroke: #4385C0; }
+    @media (prefers-color-scheme: dark) {
+      .bg      { fill: #0a0b0e; stroke: #46cee6; stroke-opacity: .22; }
+      .label   { fill: #93e6ef; fill-opacity: .6; }
+      .title   { fill: #eef9fb; }
+      .accent  { fill: #46cee6; }
+      .sub     { fill: #b8e8ef; fill-opacity: .8; }
+      .rule    { fill: #46cee6; }
+      .markJ   { stroke: #eef9fb; }
+      .markD   { stroke: #46cee6; }
+      .dot     { fill: #1a8499; }
+      .dotHi   { fill: #46cee6; }
+      .link    { stroke: #1a8499; }
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="998" height="298" rx="20"/>
+
+  <!-- faint constellation -->
+  <g class="link" stroke-width="1" stroke-opacity=".35" fill="none">
+    <path d="M590 60 L668 34 L752 70 L846 40 L930 86"/>
+    <path d="M930 86 L958 170 L940 214"/>
+    <path d="M590 60 L612 150"/>
+  </g>
+  <g class="dot" fill-opacity=".55">
+    <circle cx="590" cy="60" r="2.5"/><circle cx="668" cy="34" r="2"/><circle cx="846" cy="40" r="2.5"/>
+    <circle cx="930" cy="86" r="2"/><circle cx="612" cy="150" r="2"/><circle cx="958" cy="170" r="2.5"/>
+    <circle cx="720" cy="236" r="2"/><circle cx="872" cy="250" r="2"/><circle cx="940" cy="214" r="2"/>
+    <circle cx="560" cy="250" r="1.5"/><circle cx="640" cy="270" r="1.5"/><circle cx="978" cy="40" r="1.5"/>
+  </g>
+  <g class="dotHi">
+    <circle cx="752" cy="70" r="3.5"/><circle cx="522" cy="30" r="2"/><circle cx="905" cy="130" r="2"/>
+  </g>
+
+  <!-- J|D mark -->
+  <g transform="translate(666 14) scale(0.3)" fill="none" stroke-width="50" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+    <path class="markJ" d="M 232.4 345.5 L 460.0 214.1 L 460.0 785.9 L 232.4 654.5 L 232.4 500.0"/>
+    <path class="markD" d="M 540.0 214.1 L 767.6 345.5 L 767.6 654.5 L 540.0 785.9 Z"/>
+  </g>
+
+  <!-- copy -->
+  <text class="label" x="64" y="86" font-family="'Manrope','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="3">HELLO, WORLD.</text>
+  <text x="62" y="182" font-family="'Manrope','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3"><tspan class="title">I’m </tspan><tspan class="accent" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-style="italic" font-weight="400" letter-spacing="0">JD</tspan><tspan class="title">.</tspan></text>
+  <text class="sub" x="64" y="236" font-family="'Manrope','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="29" font-weight="500">I build things, then make them better.</text>
+  <rect class="rule" x="64" y="262" width="44" height="3" rx="1.5"/>
+</svg>
