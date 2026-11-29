@@ -1,5 +1,15 @@
 <div align="center">
-  <img src="profile-banner.svg" alt="Hello, world. I'm JD. I build things, then make them better." width="100%">
+
+<img src="https://img.shields.io/badge/HELLO_WORLD-095764?style=for-the-badge&labelColor=095764" alt="Hello, world." title="Hello, world.">
+
+<h1 align="center">I'm <i>JD</i>.</h1>
+
+<p align="center"><i>I build things, then make them better.</i></p>
+
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-095764?style=flat-square" alt="">
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-1a8499?style=flat-square" alt="">
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-93e6ef?style=flat-square" alt="">
+
 </div>
 
 <br>
@@ -12,18 +22,32 @@ I like turning ideas into things people can actually use, and I'm just as curiou
 
 ### How I like to *build*
 
-- **Start with a real problem.** An idea is only as good as the person it helps.
-- **Function and feel, together.** If it works but frustrates people, it isn't finished.
-- **Clean over clever.** Tidy design and maintainable code are a kindness to the next reader, usually future me.
-- **Learn by building.** Build it, test it, improve it, break it on purpose, repeat.
-
-<br>
-
-### Currently *curious* about
-
-- **Java**: how a language that values structure shapes the way I think about systems.
-- **APIs**: how separate pieces of software talk to each other, and what makes that conversation pleasant.
-- **AI-assisted development**: finding the practical middle, where it's a good collaborator and the judgment stays mine.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/01-095764?style=for-the-badge" alt="01" title="Principle one"><br>
+      <b>Start with a real problem.</b><br>
+      An idea is only as good as the person it helps.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/02-1a8499?style=for-the-badge" alt="02" title="Principle two"><br>
+      <b>Function and feel, together.</b><br>
+      If it works but frustrates people, it isn't finished.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/03-1a8499?style=for-the-badge" alt="03" title="Principle three"><br>
+      <b>Clean over clever.</b><br>
+      Tidy design and maintainable code are a kindness to the next reader, usually future me.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/04-095764?style=for-the-badge" alt="04" title="Principle four"><br>
+      <b>Learn by building.</b><br>
+      Build it, test it, improve it, break it on purpose, repeat.
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -31,17 +55,24 @@ I like turning ideas into things people can actually use, and I'm just as curiou
 
 I have high standards, and I'm not shy about them. They show up in more places than my code.
 
-<details>
-<summary><b>Standards, off the clock</b></summary>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/SUSHI-095764?style=for-the-badge" alt="Sushi" title="Sushi"><br>
+      Good rice, good fish, and the restraint to leave it alone. I can tell when a kitchen respects the ingredient.
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/STYLE-1a8499?style=for-the-badge" alt="Style" title="Style"><br>
+      Dressing well is a design discipline: fit, proportion, and the one detail that makes it look decided rather than accidental.
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/FRAGRANCE-095764?style=for-the-badge" alt="Fragrance and grooming" title="Fragrance and grooming"><br>
+      Presentation is part of the experience. The right scent, a clean finish, nothing left to chance.
+    </td>
+  </tr>
+</table>
 
-<br>
-
-- **Sushi.** Good rice, good fish, and the restraint to leave it alone. I can tell when a kitchen respects the ingredient.
-- **Style.** Dressing well is a design discipline: fit, proportion, and the one detail that makes it look decided rather than accidental.
-- **Fragrance and grooming.** Presentation is part of the experience. The right scent, a clean finish, nothing left to chance.
-- **The through-line.** Taste is just attention to detail with better lighting. If my name is on it, it's finished.
-
-</details>
+> **The through-line.** Taste is just attention to detail with better lighting. If my name is on it, it's finished.
 
 <details>
 <summary><b>Psst. There's an easter egg in here</b></summary>
@@ -58,9 +89,13 @@ if (visitor.hasTaste()) {
 
 <br>
 
----
-
 <div align="center">
+
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-095764?style=flat-square" alt="">
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-1a8499?style=flat-square" alt="">
+<img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-93e6ef?style=flat-square" alt="">
+
+<br>
 
 *Thanks for stopping by. Make yourself at home.*
 *I'll keep the tests green and the standards high.*
