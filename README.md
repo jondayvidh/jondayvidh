@@ -13,7 +13,7 @@
 
 </div>
 
-Hi, I'm **JD**, a Computer Engineering undergraduate at the Polytechnic University of the Philippines, specializing in System Development.
+I'm a Computer Engineering undergraduate at the Polytechnic University of the Philippines, specializing in System Development.
 
 I like turning ideas into things people can actually use, and I'm just as curious about what happens *underneath* an interface as what's on top of it. Somewhere between "how does this work?" and "why does this feel nice?" is where I do my best thinking. I'm particular about both.
 
@@ -72,7 +72,7 @@ I like a high bar and I'm not shy about it. It doesn't clock out when I close th
       <br>
       <dl><dd>
         <img src="https://img.shields.io/badge/SUSHI-095764?style=for-the-badge" alt="Sushi" title="Sushi"><br>
-        A good sushi night is one of my favorite things. I love the flavors, the freshness, and the whole little ritual of it.
+        A good sushi night is one of my favorite things: the flavors, the freshness, the whole little ritual of it.
       </dd></dl>
     </td>
     <td width="33%" valign="top">
@@ -86,13 +86,13 @@ I like a high bar and I'm not shy about it. It doesn't clock out when I close th
       <br>
       <dl><dd>
         <img src="https://img.shields.io/badge/FRAGRANCE-095764?style=for-the-badge" alt="Fragrance and grooming" title="Fragrance and grooming"><br>
-        I love smelling good and discovering new scents. The right fragrance is the finishing touch that makes the whole look feel complete.
+        Few things beat smelling good, and finding a new scent is half the fun. The right fragrance is the finishing touch that completes the look.
       </dd></dl>
     </td>
   </tr>
 </table>
 
-> Different interests, same habit: I notice the details. If my name is on it, it's finished.
+> Sushi, style, scent: three different worlds, one habit. I notice the details, and if my name is on it, it's finished.
 
 <div align="center">
 
@@ -102,6 +102,6 @@ I like a high bar and I'm not shy about it. It doesn't clock out when I close th
 <img src="https://img.shields.io/badge/%20%20%20%20%20%20%20-93e6ef?style=flat-square" alt=""><br><br></p>
 
 *Thanks for stopping by. Make yourself at home.*
-*I'll keep the tests green and the standards high.*
+*I'll keep the tests green and the bar high.*
 
 </div>
